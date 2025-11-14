@@ -1,0 +1,9 @@
+* { box-sizing: border-box; font-family: Arial, sans-serif; }
+body { margin: 0; background: #f3f6fb; color: #111; }
+.container { max-width: 900px; margin: 40px auto; padding: 20px; }
+.card { background: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 6px 18px rgba(0,0,0,0.06); }
+.header { display:flex; justify-content:space-between; align-items:center; margin-bottom:20px; }
+.button { background:#2563eb; color:#fff; padding:8px 14px; border:none; border-radius:6px; cursor:pointer; }
+.input { width:100%; padding:10px; margin:8px 0; border-radius:6px; border:1px solid #ddd; }
+.job { border:1px solid #eee; padding:12px; border-radius:6px; margin-bottom:10px; }
+.link { color:#2563eb; text-decoration:none; }
